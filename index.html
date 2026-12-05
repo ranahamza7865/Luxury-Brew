@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Brew: Where Every Cup Becomes a Ritual</title>
+  <meta name="description" content="Luxury Brew is a specialty coffee house. Rare single-origin beans roasted in small batches, master baristas, and a warm room to slow down in.">
+  <meta name="theme-color" content="#241a12">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:wght@300..700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d9a95f' stroke-width='1.5'><path d='M10 2v2'/><path d='M14 2v2'/><path d='M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1'/><path d='M6 2v2'/></svg>">
+</head>
+<body>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Luxury Brew, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg>
+        </span>
+        <span class="brand-words">
+          <span class="brand-name">Luxury</span>
+          <span class="brand-sub">Brew</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#specialties" class="nav-link">Specialties</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-header">Reserve a Table</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-menu-inner container" aria-label="Mobile">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#menu" class="mobile-link">Menu</a>
+      <a href="#specialties" class="mobile-link">Specialties</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#contact" class="btn btn-primary mobile-cta">Reserve a Table</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" id="hero-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=80" alt="" fetchpriority="high">
+      </div>
+      <div class="hero-shade hero-shade-r" aria-hidden="true"></div>
+      <div class="hero-shade hero-shade-t" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-eyebrow hero-in" style="--d:.15s">
+          <span class="rule" aria-hidden="true"></span>
+          <span class="label-lg">Welcome To Rana Hamza's Coffee House EST. 2014</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="line-mask"><span class="line hero-in" style="--d:.3s">Where Every Cup</span></span>
+          <span class="line-mask"><span class="line accent hero-in" style="--d:.45s">Becomes a Ritual</span></span>
+        </h1>
+        <p class="hero-lede hero-in" style="--d:.6s">Rare single-origin beans, roasted each dawn and poured with patience.</p>
+        <div class="hero-actions hero-in" style="--d:.75s">
+          <a href="#menu" class="btn btn-primary btn-hero">Explore Our Menu
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#about" class="btn btn-ghost btn-hero">Our Story</a>
+        </div>
+        <div class="hero-stats hero-in" style="--d:.9s">
+          <div><span class="stat-num">12</span><span class="stat-label">Origins</span></div>
+          <div><span class="stat-num">48h</span><span class="stat-label">Roast to cup</span></div>
+          <div><span class="stat-num">4.9</span><span class="stat-label">Guest rating</span></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to our story">
+        <span class="label-sm">Scroll</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Espresso<i>✦</i></span><span class="marquee-item">Single Origin<i>✦</i></span><span class="marquee-item">Small Batch<i>✦</i></span><span class="marquee-item">Latte Art<i>✦</i></span><span class="marquee-item">Cold Brew<i>✦</i></span><span class="marquee-item">Hand Roasted<i>✦</i></span><span class="marquee-item">Espresso<i>✦</i></span><span class="marquee-item">Single Origin<i>✦</i></span><span class="marquee-item">Small Batch<i>✦</i></span><span class="marquee-item">Latte Art<i>✦</i></span><span class="marquee-item">Cold Brew<i>✦</i></span><span class="marquee-item">Hand Roasted<i>✦</i></span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-photos" data-reveal>
+          <figure class="photo-main" data-parallax="-6">
+            <img src="https://images.unsplash.com/photo-1771784969433-970ccd2078ce?auto=format&fit=crop&w=1000&q=80" alt="Barista preparing a drink behind a rustic counter" loading="lazy">
+          </figure>
+          <figure class="photo-overlap" data-parallax="10">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=80" alt="Freshly roasted coffee beans" loading="lazy">
+          </figure>
+          <div class="about-badge">
+            <span class="badge-num">12</span>
+            <span class="badge-label">Years of<br>craft</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div data-reveal>
+            <div class="section-label left">
+              <span class="rule" aria-hidden="true"></span>
+              <span class="label-lg">Our Story</span>
+            </div>
+            <h2 class="section-title">Built from an <em class="accent">obsession</em> with the bean</h2>
+          </div>
+          <div class="about-text" data-reveal style="--rd:.1s">
+            <p>Luxury Brew opened in 2014 with one lever machine behind a narrow Soho door, run by a founder who held coffee to the standard of a fine vintage.</p>
+            <p>Today we roast upstairs each morning and buy directly from growers we know by name. Every barista trains three hundred hours before their first guest.</p>
+          </div>
+          <div class="about-points" data-reveal style="--rd:.2s">
+            <div><h3>Ethically Sourced</h3><p>Direct relationships with fourteen family farms.</p></div>
+            <div><h3>Roasted Daily</h3><p>Small batches, never two days old.</p></div>
+            <div><h3>Crafted by Hand</h3><p>Every cup pulled by a certified barista.</p></div>
+          </div>
+          <p class="founder" data-reveal style="--rd:.3s">Elena Ashford, Founder</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-label center">
+            <span class="rule" aria-hidden="true"></span>
+            <span class="label-lg">Our Menu</span>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title">The <em class="accent">classics</em>, perfected</h2>
+          <p class="section-lede">Six timeless recipes, each built on our house blend of Ethiopian and Colombian beans. Ask your barista about today’s guest single origin.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-cell" data-reveal>
+            <div class="tilt" data-tilt>
+              <div class="tilt-glow" aria-hidden="true"></div>
+              <div class="menu-media">
+                <img src="https://images.unsplash.com/photo-1475296204602-08d15839e95f?auto=format&fit=crop&w=900&q=80" alt="Espresso" loading="lazy">
+                <span class="price">£3.20</span>
+              </div>
+              <div class="menu-body">
+                <h3>Espresso</h3>
+                <p>A tight double shot pulled at nine bars, crowned with a dense hazel crema.</p>
+                <div class="notes">Dark cacao, molasses</div>
+              </div>
+            </div>
+          </article>
+          <article class="menu-cell" data-reveal style="--rd:.08s">
+            <div class="tilt" data-tilt>
+              <div class="tilt-glow" aria-hidden="true"></div>
+              <div class="menu-media">
+                <img src="https://images.unsplash.com/photo-1636875485729-02ec3ec9091c?auto=format&fit=crop&w=900&q=80" alt="Cappuccino" loading="lazy">
+                <span class="price">£4.10</span>
+              </div>
+              <div class="menu-body">
+                <h3>Cappuccino</h3>
+                <p>Equal parts espresso, steamed milk and velvet foam, dusted with cocoa.</p>
+                <div class="notes">Toasted hazelnut, cream</div>
+              </div>
+            </div>
+          </article>
+          <article class="menu-cell" data-reveal style="--rd:.16s">
+            <div class="tilt" data-tilt>
+              <div class="tilt-glow" aria-hidden="true"></div>
+              <div class="menu-media">
+                <img src="https://images.unsplash.com/photo-1792655421196-1dbf8d3e4773?auto=format&fit=crop&w=900&q=80" alt="Latte" loading="lazy">
+                <span class="price">£4.40</span>
+              </div>
+              <div class="menu-body">
+                <h3>Latte</h3>
+                <p>Silky micro-foamed milk folded into espresso and finished with rosetta art.</p>
+                <div class="notes">Caramel, honey</div>
+              </div>
+            </div>
+          </article>
+          <article class="menu-cell" data-reveal>
+            <div class="tilt" data-tilt>
+              <div class="tilt-glow" aria-hidden="true"></div>
+              <div class="menu-media">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80" alt="Americano" loading="lazy">
+                <span class="price">£3.60</span>
+              </div>
+              <div class="menu-body">
+                <h3>Americano</h3>
+                <p>Espresso lengthened with hot filtered water for a clean, elegant cup.</p>
+                <div class="notes">Brown sugar, citrus</div>
+              </div>
+            </div>
+          </article>
+          <article class="menu-cell" data-reveal style="--rd:.08s">
+            <div class="tilt" data-tilt>
+              <div class="tilt-glow" aria-hidden="true"></div>
+              <div class="menu-media">
+                <img src="https://images.unsplash.com/photo-1618576230663-9714aecfb99a?auto=format&fit=crop&w=900&q=80" alt="Mocha" loading="lazy">
+                <span class="price">£4.80</span>
+              </div>
+              <div class="menu-body">
+                <h3>Mocha</h3>
+                <p>Single-origin chocolate melted into espresso and steamed milk.</p>
+                <div class="notes">Dark chocolate, vanilla</div>
+              </div>
+            </div>
+          </article>
+          <article class="menu-cell" data-reveal style="--rd:.16s">
+            <div class="tilt" data-tilt>
+              <div class="tilt-glow" aria-hidden="true"></div>
+              <div class="menu-media">
+                <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=80" alt="Cold Coffee" loading="lazy">
+                <span class="price">£4.60</span>
+              </div>
+              <div class="menu-body">
+                <h3>Cold Coffee</h3>
+                <p>Eighteen-hour slow-steeped cold brew over hand-cut ice with a splash of cream.</p>
+                <div class="notes">Stone fruit, cocoa nib</div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="menu-foot" data-reveal>Oat, almond and whole milk at no extra charge, decaf on request</p>
+      </div>
+    </section>
+
+    <!-- Specialties -->
+    <section class="section specialties" id="specialties">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-label center">
+            <span class="rule" aria-hidden="true"></span>
+            <span class="label-lg">Our Specialties</span>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title">Signature cups, <em class="accent">only at Luxury Brew</em></h2>
+          <p class="section-lede">Months in the tasting lab went into these three. They are the reason guests cross the city.</p>
+        </div>
+        <div class="spec-list">
+          <div class="spec-row" data-reveal>
+            <div class="spec-media parallax-clip">
+              <img src="https://images.unsplash.com/photo-1506188044630-210826194885?auto=format&fit=crop&w=1200&q=80" alt="The Amber Hour" loading="lazy">
+              <span class="spec-num" aria-hidden="true">01</span>
+            </div>
+            <div class="spec-copy">
+              <span class="chip">Signature</span>
+              <h3>The Amber Hour</h3>
+              <p>House espresso layered over saffron oat milk and wildflower honey, finished with a whisper of edible gold.</p>
+              <div class="spec-price"><span>£7.50</span><span class="fade-rule" aria-hidden="true"></span></div>
+            </div>
+          </div>
+          <div class="spec-row flip" data-reveal>
+            <div class="spec-media parallax-clip">
+              <img src="https://images.unsplash.com/photo-1562447457-579fc34967fb?auto=format&fit=crop&w=1200&q=80" alt="Bitter Bloom Tonic" loading="lazy">
+              <span class="spec-num" aria-hidden="true">02</span>
+            </div>
+            <div class="spec-copy">
+              <span class="chip">Seasonal</span>
+              <h3>Bitter Bloom Tonic</h3>
+              <p>Cold brew poured over blood-orange tonic with a bruised sprig of rosemary. Bright, bitter, endlessly refreshing.</p>
+              <div class="spec-price"><span>£6.80</span><span class="fade-rule" aria-hidden="true"></span></div>
+            </div>
+          </div>
+          <div class="spec-row" data-reveal>
+            <div class="spec-media parallax-clip">
+              <img src="https://images.unsplash.com/photo-1796130563721-ddb7e31ba692?auto=format&fit=crop&w=1200&q=80" alt="Cacao Ceremony" loading="lazy">
+              <span class="spec-num" aria-hidden="true">03</span>
+            </div>
+            <div class="spec-copy">
+              <span class="chip">Barista’s Choice</span>
+              <h3>Cacao Ceremony</h3>
+              <p>Yirgacheffe espresso with stone-ground seventy percent cacao and cardamom cream, grated at the table.</p>
+              <div class="spec-price"><span>£7.20</span><span class="fade-rule" aria-hidden="true"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience" id="experience">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-label center">
+            <span class="rule" aria-hidden="true"></span>
+            <span class="label-lg">The Coffee Experience</span>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title">From <em class="accent">bean</em> to perfect cup</h2>
+          <p class="section-lede">Five deliberate steps, each an act of care. Select a stage to follow the journey.</p>
+        </div>
+        <div class="exp-grid">
+          <div class="exp-stage" data-reveal id="exp-stage">
+            <img src="https://images.unsplash.com/photo-1551610290-e153ec567dd8?auto=format&fit=crop&w=900&q=80" alt="Cherries being sourced at the farm" data-step-img="0">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80" alt="Beans tumbling in the roaster" data-step-img="1" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1620820186187-fc32e79adb74?auto=format&fit=crop&w=900&q=80" alt="Ground coffee on a dark surface" data-step-img="2" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1524686788093-aa1f9c0f7c4f?auto=format&fit=crop&w=900&q=80" alt="Espresso extracting from the machine" data-step-img="3" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1530629159325-9c378fc150b9?auto=format&fit=crop&w=900&q=80" alt="A finished cup with latte art" data-step-img="4" loading="lazy">
+            <div class="stage-shade" aria-hidden="true"></div>
+            <span class="stage-num" id="stage-num" aria-hidden="true">01</span>
+          </div>
+          <div class="exp-steps" data-reveal style="--rd:.1s" id="exp-steps">
+            <div class="step is-open">
+              <button type="button" class="step-head" data-step="0" aria-expanded="true" aria-controls="step-panel-0">
+                <span class="step-bar" aria-hidden="true"></span>
+                <span class="step-num">01</span>
+                <span class="step-title">Sourced</span>
+              </button>
+              <div class="step-panel" id="step-panel-0">
+                <div class="step-text"><p>We travel to family farms in Ethiopia, Colombia and Guatemala, paying well above fair trade for the top lots of each harvest.</p></div>
+              </div>
+            </div>
+            <div class="step">
+              <button type="button" class="step-head" data-step="1" aria-expanded="false" aria-controls="step-panel-1">
+                <span class="step-bar" aria-hidden="true"></span>
+                <span class="step-num">02</span>
+                <span class="step-title">Roasted</span>
+              </button>
+              <div class="step-panel" id="step-panel-1">
+                <div class="step-text"><p>Small drum batches roasted upstairs each morning, rested just long enough for the flavours to settle.</p></div>
+              </div>
+            </div>
+            <div class="step">
+              <button type="button" class="step-head" data-step="2" aria-expanded="false" aria-controls="step-panel-2">
+                <span class="step-bar" aria-hidden="true"></span>
+                <span class="step-num">03</span>
+                <span class="step-title">Ground</span>
+              </button>
+              <div class="step-panel" id="step-panel-2">
+                <div class="step-text"><p>Dosed and ground to order on calibrated burrs, matched to the day’s humidity and roast.</p></div>
+              </div>
+            </div>
+            <div class="step">
+              <button type="button" class="step-head" data-step="3" aria-expanded="false" aria-controls="step-panel-3">
+                <span class="step-bar" aria-hidden="true"></span>
+                <span class="step-num">04</span>
+                <span class="step-title">Extracted</span>
+              </button>
+              <div class="step-panel" id="step-panel-3">
+                <div class="step-text"><p>Water at a steady ninety-three degrees, pulled through with a barista watching every gram and second.</p></div>
+              </div>
+            </div>
+            <div class="step">
+              <button type="button" class="step-head" data-step="4" aria-expanded="false" aria-controls="step-panel-4">
+                <span class="step-bar" aria-hidden="true"></span>
+                <span class="step-num">05</span>
+                <span class="step-title">Served</span>
+              </button>
+              <div class="step-panel" id="step-panel-4">
+                <div class="step-text"><p>Poured at the table with a short story of where it came from, while the crema is still whole.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section why">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-label center">
+            <span class="rule" aria-hidden="true"></span>
+            <span class="label-lg">Why Choose Us</span>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title">Uncompromising in <em class="accent">every detail</em></h2>
+        </div>
+        <div class="why-grid" data-reveal>
+          <div class="why-cell">
+            <span class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"/><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"/><path d="M5 21h14"/></svg>
+            </span>
+            <h3>Premium Beans</h3>
+            <p>Specialty-grade arabica scoring eighty-six points and above, traceable to a single farm.</p>
+            <span class="grow-rule" aria-hidden="true"></span>
+          </div>
+          <div class="why-cell">
+            <span class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+            </span>
+            <h3>Expert Baristas</h3>
+            <p>A team with national latte-art and brewing titles behind the bar every day.</p>
+            <span class="grow-rule" aria-hidden="true"></span>
+          </div>
+          <div class="why-cell">
+            <span class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.28 1 1 0 0 0-1.75-.33C15.83 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20"/><path d="M2 21a5 5 0 0 1 2.91-4.54C7.61 15.21 8.35 15.24 11 13"/></svg>
+            </span>
+            <h3>Fresh Ingredients</h3>
+            <p>Organic dairy, house-made syrups and pastries baked before the first pour.</p>
+            <span class="grow-rule" aria-hidden="true"></span>
+          </div>
+          <div class="why-cell">
+            <span class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/><path d="M4 18v2"/><path d="M20 18v2"/><path d="M12 4v9"/></svg>
+            </span>
+            <h3>Cozy Atmosphere</h3>
+            <p>Velvet booths, warm brass light and quiet records, a room built for staying.</p>
+            <span class="grow-rule" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews">
+      <div class="container reviews-inner">
+        <div class="section-head" data-reveal>
+          <div class="section-label center">
+            <span class="rule" aria-hidden="true"></span>
+            <span class="label-lg">Guest Reviews</span>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title">Words from our <em class="accent">guests</em></h2>
+        </div>
+        <div class="review-slider" data-reveal id="review-slider">
+          <svg class="quote-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+          <div class="review-window">
+            <figure class="review is-active" data-review="0">
+              <div class="stars" role="img" aria-label="Five out of five stars">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg>
+              </div>
+              <blockquote>The Amber Hour is less a drink and more a small ceremony. I plan my week around it.</blockquote>
+              <figcaption><span class="who">Amara Osei</span><span class="role">Regular since 2019</span></figcaption>
+            </figure>
+            <figure class="review" data-review="1">
+              <div class="stars" role="img" aria-label="Five out of five stars">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg>
+              </div>
+              <blockquote>I have reviewed cafés for a decade. This is the most disciplined espresso program in the city.</blockquote>
+              <figcaption><span class="who">Tom Bradley</span><span class="role">Food Writer, The Weekend Table</span></figcaption>
+            </figure>
+            <figure class="review" data-review="2">
+              <div class="stars" role="img" aria-label="Five out of five stars">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg>
+              </div>
+              <blockquote>Walked in lost, left with a favorite corner booth and a new standard for what coffee can be.</blockquote>
+              <figcaption><span class="who">Sofia Reyes</span><span class="role">First visit</span></figcaption>
+            </figure>
+            <figure class="review" data-review="3">
+              <div class="stars" role="img" aria-label="Five out of five stars">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.1l5.2.8a.5.5 0 0 1 .3.9l-3.7 3.6a2.1 2.1 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2.1 2.1 0 0 0-2 0l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1a2.1 2.1 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.8a2.1 2.1 0 0 0 1.6-1.1z"/></svg>
+              </div>
+              <blockquote>The barista remembered my order from two weeks ago. That is the whole review, honestly.</blockquote>
+              <figcaption><span class="who">Priya Nair</span><span class="role">Morning commuter</span></figcaption>
+            </figure>
+          </div>
+          <div class="review-controls">
+            <button type="button" class="ctrl" data-prev aria-label="Previous review">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <div class="dots" role="tablist" aria-label="Choose review">
+              <button type="button" class="dot is-active" data-dot="0" aria-label="Show review 1"></button>
+              <button type="button" class="dot" data-dot="1" aria-label="Show review 2"></button>
+              <button type="button" class="dot" data-dot="2" aria-label="Show review 3"></button>
+              <button type="button" class="dot" data-dot="3" aria-label="Show review 4"></button>
+            </div>
+            <button type="button" class="ctrl" data-next aria-label="Next review">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <dialog class="lightbox" id="lightbox">
+      <img src="https://images.unsplash.com/photo-1789117905364-24edc50405ee?auto=format&fit=crop&w=1600&q=80" alt="" id="lightbox-img">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </dialog>
+
+    <!-- CTA -->
+    <section class="section cta">
+      <div class="container cta-inner">
+        <div class="cta-card" data-reveal>
+          <span class="cta-fan" aria-hidden="true"></span>
+          <h3>The kettle is already on</h3>
+          <p>Join us for a slow morning ritual, an afternoon tasting flight, or an evening pour at the bar.</p>
+        </div>
+        <div class="cta-actions" data-reveal style="--rd:.1s">
+          <a href="#contact" class="btn btn-primary btn-hero">Reserve a Table</a>
+          <a href="#menu" class="btn btn-ghost btn-hero">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-label center">
+            <span class="rule" aria-hidden="true"></span>
+            <span class="label-lg">Contact</span>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title">Find your way <em class="accent">to us</em></h2>
+          <p class="section-lede">Reservations, private events, wholesale beans, or a simple question. We would love to hear from you.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-rows" data-reveal>
+            <a class="contact-row" href="https://maps.google.com/?q=Soho+London" target="_blank" rel="noreferrer">
+              <span class="row-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span class="row-text">
+                <span class="row-label">Visit</span>
+                <span class="row-value">Walton Cantt, Lahore Pakistan</span>
+              </span>
+            </a>
+            <a class="contact-row" href="tel:+442079460958">
+              <span class="row-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="row-text">
+                <span class="row-label">Call</span>
+                <span class="row-value">+92 3034366481</span>
+              </span>
+            </a>
+            <a class="contact-row" href="mailto:hello@luxurybrew.coffee">
+              <span class="row-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 8L2 7"/></svg>
+              </span>
+              <span class="row-text">
+                <span class="row-label">Write</span>
+                <span class="row-value">ranahamza3660@gmail.com</span>
+              </span>
+            </a>
+            <div class="hours">
+              <h3>Hours</h3>
+              <p>Monday to Friday, 7am until 7pm</p>
+              <p>Weekends, 8am until 9pm</p>
+            </div>
+          </div>
+          <form class="reserve-form" id="reserve-form" data-reveal style="--rd:.1s" action="#" method="POST" data-endpoint="">
+            <div class="form-grid">
+              <label class="field"><span class="label-sm">Name</span><input type="text" name="name" autocomplete="name" required></label>
+              <label class="field"><span class="label-sm">Email</span><input type="email" name="email" autocomplete="email" required></label>
+              <label class="field"><span class="label-sm">Date</span><input type="date" name="date" required></label>
+              <label class="field"><span class="label-sm">Time</span><input type="time" name="time" required></label>
+              <label class="field"><span class="label-sm">Guests</span>
+                <select name="guests" required>
+                  <option value="2">2 people</option>
+                  <option value="1">1 person</option>
+                  <option value="3">3 people</option>
+                  <option value="4">4 people</option>
+                  <option value="5+">5 or more</option>
+                </select>
+              </label>
+              <label class="field"><span class="label-sm">Occasion</span>
+                <select name="occasion">
+                  <option value="">Just coffee</option>
+                  <option value="birthday">Birthday</option>
+                  <option value="meeting">A quiet meeting</option>
+                  <option value="tasting">Tasting flight</option>
+                </select>
+              </label>
+              <label class="field wide"><span class="label-sm">Notes</span><textarea name="notes" rows="3" placeholder="Anything we should know?"></textarea></label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-form">Request Reservation
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+            <p class="form-note" id="form-note">This sample form is not connected to a booking system yet.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-watermark" aria-hidden="true">Luxury</div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Luxury Brew, back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg>
+          </span>
+          <span class="brand-words">
+            <span class="brand-name">Luxury</span>
+            <span class="brand-sub">Brew</span>
+          </span>
+        </a>
+        <p>A luxury specialty coffee house. Rare single-origin beans, master baristas and a warm room to slow down in.</p>
+        <div class="socials">
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Z"/><path d="M176,56a48,48,0,0,1,48,48v80a48,48,0,0,1-48,48H80a48,48,0,0,1-48-48V104A48,48,0,0,1,80,56ZM80,40A64,64,0,0,0,16,104v80a64,64,0,0,0,64,64h96a64,64,0,0,0,64-64V104a64,64,0,0,0-64-64Zm104,28a12,12,0,1,1-12-12A12,12,0,0,1,184,68Z"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"/></svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X">
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208,24H48A24,24,0,0,0,24,48V208a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V48A24,24,0,0,0,208,24Zm-8.69,64-34.35,34.35L198.5,184H163.31L140.53,151.4,112.66,184H64.69l37.53-42.6L60.5,72H95.69l21.06,30.22L145.34,72ZM171.6,168l-84.8-80h17.6l84.8,80Z"/></svg>
+          </a>
+          <a href="https://pinterest.com" target="_blank" rel="noreferrer" aria-label="Pinterest">
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24a104,104,0,0,0-37.85,200.94,4,4,0,0,0,5.35-4.63c-.72-3.11-1.79-8.14-2.28-11.9a4,4,0,0,0-1.36-2.53A31.94,31.94,0,0,1,80,182.62c0-15.52,11.5-29.68,29.42-33.4a4,4,0,0,0,3.15-3.11l1.35-6.15a4,4,0,0,0-4.63-4.79C85.94,139.09,64,156.23,64,182.62a38.2,38.2,0,0,0,9.86,26.31,102.87,102.87,0,0,1-9.32-7.13A104,104,0,1,1,128,24Zm36.49,93.85c0,31.36-16.36,53.21-39.78,53.21a28.42,28.42,0,0,1-25.61-13.4l-6.61,25.36c-2.29,8.87-6.71,18.5-10.16,24.9a104.35,104.35,0,0,0,28.94,4.08,103.9,103.9,0,0,0,41.62-8.64,4,4,0,0,0,2.34-3.39C158.15,168.48,164.49,117.85,164.49,117.85Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#specialties">Specialties</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>Walton Cantt<br>Lahore Pakistan</p>
+        <p>+92 3034366481<br>ramahamza3660@gmail.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon to Fri, 7am until 7pm</p>
+        <p>Weekends, 8am until 9pm</p>
+        <p class="footer-note">Sample content for a demo brand. Replace with your own details.</p>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>© 2026 Luxury Brew. Crafted with patience.</p>
+      <p>Photography via Unsplash.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
